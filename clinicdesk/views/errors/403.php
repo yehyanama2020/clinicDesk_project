@@ -1,0 +1,3 @@
+<?php
+
+echo '<h2>403 - Access Denied</h2>';
